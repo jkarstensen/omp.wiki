@@ -1,16 +1,9 @@
 # The Matlab Files</A>
 </H2>
 ## System requirements
-	<LI>Matlab 4.2 or Matlab 5;
-	<LI>the Seawater Matlab library of Phil Morgan (CSIRO Marine Research, Hobart, <A
- HREF="node5.html#morgan94">12</A>). This library can be downloaded via anonymous ftp to <FONT COLOR="#7C0418">ftp.ml.csiro.au</FONT> (192.67.12.100); the files are in
-<FONT COLOR="#7C0418">/pub/morgan/seawater</FONT>. 
-</UL>
-<P>
-<H3><A NAME="SECTION00412">Installing the files</A></H3>
-<UL>
-	<LI>Download the OMP analysis Matlab files from the  page <A HREF="node6.html">The Matlab code</A> of this user manual and place them into a directory/folder accessible to your Matlab path.
-	<LI>Install Phil Morgan's Seawater library into your Matlab path.
+	<LI>Matlab > 4.2 
+
+	<LI>Download the OMP analysis Matlab files from this page and place them into a directory/folder accessible to your Matlab path.
  <LI>Check that everything is done and at the correct place; you should have the following files in your OMP directory:<P>
 <CENTER><TABLE BORDER CELLPADDING=10>
 	<TR>
