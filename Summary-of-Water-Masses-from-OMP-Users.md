@@ -1,14 +1,7 @@
-<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 3.2 Final//EN">
-<HTML>
- <HEAD>
-  <TITLE>Summary of Water Masses from OMP Users</TITLE>
- </HEAD>
- <BODY background="ifm_bgr.gif" BGCOLOR="#FFFFFF">
 
-<H1>Source Water Masses to be used for mixing studies</H1>
+## Source Water Masses to be used for mixing studies
 
-<HR width="100%">
-<BR>
+
 <P>
 If one starts to use OMP analysis the first and fundamental
 problem that arises is the definition of the water masses for the mixing
